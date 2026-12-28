@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.pokestancik04.rpmixer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "LifecycledResourceManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

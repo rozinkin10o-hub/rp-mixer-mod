@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pokestancik-rp-mixer",
+  "version": "${version}",
+  "name": "RP Mixer by pokestancik_04",
+  "description": "Выбор текстур мечей, брони, булавы, пёрлов, яблок, хорусов и зелий из разных ресурспаков в одном меню.",
+  "authors": [
+    "pokestancik_04"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.pokestancik04.rpmixer.RpMixerClient"
+    ]
+  },
+  "mixins": [
+    "pokestancik-rp-mixer.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
